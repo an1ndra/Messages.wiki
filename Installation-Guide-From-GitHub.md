@@ -1,5 +1,3 @@
-# Solving "Install Blocked" Issues on Android (Sideloading [Messages](https://github.com/an1ndra/Messages))
-
 Android and Google Play Protect actively try to stop users from installing apps that don't come from the Play Store. This is a **security feature**, not a bug — but it can confuse people trying to install [Messages](https://github.com/an1ndra/Messages/releases) app from GitHub Releases or F-Droid. This guide explains why it happens and exactly how to solve it, on every Android version.
 
 ## Table of Contents
