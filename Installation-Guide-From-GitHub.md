@@ -101,4 +101,4 @@ This isn't a Google Play Protect block — it's usually one of:
 
 ---
 
-*See also: [Installation Guide](Installation-Guide) for the full install walkthrough from F-Droid and GitHub Releases.*
+*See also: [Installation Guide](https://github.com/an1ndra/Messages/wiki/Installation-Guide-%E2%80%94-Messages-(F%E2%80%90Droid)) for the full install walkthrough from F-Droid and GitHub Releases.*
