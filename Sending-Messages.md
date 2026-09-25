@@ -1,0 +1,124 @@
+# Sending Messages
+
+---
+
+## Writing a message
+
+Type in the box at the bottom of the chat and tap **send**.
+
+If your message is very long, the app splits it into parts for you. You do not need to do anything.
+
+**Sending pictures** — tap the **+** button next to the message box, then choose:
+
+- **Gallery** — pick an existing picture
+- **Camera** — take a new one
+
+Pictures are sent as MMS.
+
+---
+
+## The message box
+
+Next to the text box you may see:
+
+| Button | When it appears |
+|---|---|
+| **+** | Always — for attaching pictures |
+| **SIM icon** | Only if you have more than one SIM. Tap it to switch SIM. See [Using Two SIM Cards](https://github.com/an1ndra/Messages/wiki/Using-Two-SIM-Cards) |
+| **Emoji** | Only if you turned on **Emoji button** in [Settings → Advanced](https://github.com/an1ndra/Messages/wiki/Settings) |
+| **send** | Always |
+
+---
+
+## Delay a message before it goes
+
+Want a few seconds to change your mind? Turn on **Delayed sending**, then every time you tap send a countdown starts instead.
+
+`Settings → Delayed sending`, then **Delay seconds** to choose 1, 3, 5, 10, or 30 seconds. Three seconds is the default.
+
+You can cancel during the countdown.
+
+---
+
+## Schedule a message for later
+
+**Press and hold the send button.** You get a date picker, then a time picker.
+
+The message is saved and will send itself at that time. It shows up in [Settings](https://github.com/an1ndra/Messages/wiki/Settings) with a cancel button, so you can call it off.
+
+> The **Scheduled messages** switch in Settings controls whether the list of scheduled messages is shown. It does not stop you scheduling — long-pressing send always works.
+
+---
+
+## Message actions
+
+**Press and hold any message** to select it. You can then select more messages the same way.
+
+A toolbar appears at the top with:
+
+| Action | What it does |
+|---|---|
+| **✕** | Leave selection mode |
+| **Copy** | Copies all selected text to your clipboard |
+| **Forward** | Sends the text to someone else — see below |
+| **Delete** | Moves the selected messages to Trash, with an Undo button |
+| **⋮** | More options, listed below |
+
+### Under the ⋮ menu
+
+| Option | When it shows | What it does |
+|---|---|---|
+| **Select all** | Always | Selects every message in the chat that is not locked |
+| **Select text** | The selection has text | Opens the message text so you can pick out part of it |
+| **Save image** | The selection is a picture | Saves the picture into `Pictures/Messages` on your phone |
+| **Share** | Exactly one message selected | Opens the normal Android share menu |
+| **View details** | Exactly one message selected | Shows the type, who it was to or from, the time, and the status |
+| **Lock** / **Unlock** | Exactly one message selected | Hides the message behind `@Lock`, or reveals it again |
+
+Forwarding sends **text only**. A forwarded picture arrives as its text, not as a new picture.
+
+Locking is covered in [Privacy and Security](https://github.com/an1ndra/Messages/wiki/Privacy-and-Security).
+
+---
+
+## Forwarding
+
+1. Select one or more messages.
+2. Tap **Forward**.
+3. Search for a contact and tap them.
+
+The message text is sent to that person as a new message.
+
+Turning off **Forwarding** in [Settings](https://github.com/an1ndra/Messages/wiki/Settings) hides the forward button.
+
+---
+
+## Replying
+
+Two ways:
+
+- **Normally** — open the chat and type.
+- **From the notification** — pull down your notifications, tap **Reply** on a message, and type without opening the app.
+
+Quick reply is not offered for senders with a name instead of a number, such as "A1-SRB" or "MY-BANK", because there is no number to reply to.
+
+---
+
+## When a message fails to send
+
+A failed message shows **Tap to retry**. Tap it and the app tries again.
+
+If you have two SIMs, the message is retried using the SIM you have selected.
+
+---
+
+## Writing in other languages
+
+If a message contains phone numbers or codes and you are reading in a right-to-left language such as Persian or Arabic, the app keeps those numbers in the correct left-to-right order. You do not need to do anything.
+
+---
+
+## Next
+
+- [Notifications](https://github.com/an1ndra/Messages/wiki/Notifications) — getting told about messages
+- [Backup and Import](https://github.com/an1ndra/Messages/wiki/Backup-and-Import) — keeping your history safe
