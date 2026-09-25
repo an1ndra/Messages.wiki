@@ -119,9 +119,9 @@ These are finished and tested but **not in your app yet**. They merge into the n
 
 **Now:** only deleted conversations are cleared automatically, after 30 days. Keyword-blocked messages and blocked senders are kept forever.
 
-**After:** all three are cleared on the same schedule, and you choose how long — 7, 30, 90, or 365 days — under a new **Auto-delete after** setting.
+**After:** all three are cleared, and you choose how long — 7, 30, 90, or 365 days — per folder. **Trash** and **Spam & Blocked** each get their own length, under **Settings → Advanced → Auto-delete**, and each can be switched off on its own so blocked messages are never touched if you would rather keep them.
 
-One detail worth knowing: a blocked sender who is still texting will not be cleared out, because their folder entry is aged by the last message rather than by when you blocked them.
+A blocked sender who is still texting is never cleared out, because their entry is aged by the last message rather than by the day you blocked them.
 
 ### Some wording will be corrected
 

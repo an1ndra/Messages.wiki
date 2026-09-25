@@ -82,7 +82,7 @@ Conversation list                     ← you start here
 - Block a phone number
 - Block words, so any message containing them is set aside
 - Both of those land in **Spam & Blocked**, not in your inbox
-- Trash keeps deleted things for 30 days before clearing them
+- Trash keeps deleted things for 30 days before clearing them — and you can set that per folder
 
 **Privacy**
 - Lock the app with your fingerprint or PIN

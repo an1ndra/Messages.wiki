@@ -104,6 +104,33 @@ If you have messages scheduled for later, they are listed at the bottom of this 
 | **Font** | System default | Choose from System default, DM Sans, Inter, Figtree, or Poppins. |
 | **Emoji button** | Off | Shows a small emoji button next to the message box. |
 
+### Auto-delete
+
+The cleanup that empties your folders for you. The top switch turns the whole
+thing off; the three below choose what it applies to.
+
+| Setting | Default | What it does |
+|---|---|---|
+| **Auto-delete** | On | The master switch. Off means nothing is deleted automatically. |
+| **Deleted chats** | On | Clears chats you have moved to Trash |
+| **Keep deleted chats for** | 30 days | How long Trash is kept before clearing. Choose 7, 30, 90, or 365 days |
+| **Blocked messages** | On | Clears messages set aside by a blocked word |
+| **Blocked senders** | On | Clears chats from numbers you blocked |
+| **Keep blocked messages & senders for** | 30 days | How long Spam & Blocked is kept before clearing. Choose 7, 30, 90, or 365 days |
+
+Trash and Spam & Blocked have **separate** lengths, so you can keep trash for a
+week and blocked messages for a year, or the other way round.
+
+The same two numbers can be changed from the folders themselves — open
+[Trash](https://github.com/an1ndra/Messages/wiki/Folders) or Spam & Blocked and
+use the bin icon at the top right. Both places change the same setting.
+
+> A blocked sender who is still texting is never cleared out, because their entry
+> is aged by the last message rather than by the day you blocked them.
+
+The cleanup runs the next time you open the app, so you do not have to think
+about it.
+
 ### Accessibility
 
 | Setting | Default | What it does |

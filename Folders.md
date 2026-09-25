@@ -53,6 +53,8 @@ A manual chat shows the **date it was deleted**. If the chat was put in Trash by
 
 **Trash empties itself after 30 days.** The app clears out old trash the next time you open it, so you do not have to think about it.
 
+The bin icon in the top right of this screen changes how long that is — 7, 30, 90, or 365 days. See [Auto-delete](https://github.com/an1ndra/Messages/wiki/Settings).
+
 > If you turn on **Permanent delete** in [Settings → Advanced](https://github.com/an1ndra/Messages/wiki/Settings), deleting skips Trash entirely and cannot be undone.
 
 ### Trash → Messages
