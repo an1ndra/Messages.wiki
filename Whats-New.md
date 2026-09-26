@@ -6,6 +6,32 @@ A plain-language list of what has changed recently, and what is coming next.
 
 ## Just added — fixes you may have hit
 
+### Expanding a notification no longer replays the whole chat
+
+**The problem:** expanding a conversation notification showed the last few messages of that conversation, whether you had read them or not — including **your own replies**. With a chat where you had replied, the notification mixed your words in with theirs and it was not obvious whose messages you were looking at.
+
+**What we did:** a notification now carries only the messages that are still unread, and only the ones that person sent. Anything you have already read drops out, and your replies are never included. The sender is named in the header, so a list of lines is never anonymous.
+
+**What you will notice:** expanding a notification from someone you have been talking to shows the messages you actually missed, not a transcript.
+
+### The badge stops climbing while you are reading
+
+**The problem:** the unread count went up even for messages arriving in the chat you were already looking at. The notification was correctly suppressed, but the count had already been written by then.
+
+**What we did:** a message that lands in the chat on screen is marked read on arrival, so the badge stays where it is while you watch the conversation fill up.
+
+### Deleting from Spam & Blocked actually deletes
+
+**The problem:** tapping **Delete** on a blocked message did nothing if you left the screen before the undo bar ran out — the delete was tied to that bar, so walking away cancelled it. Blocked conversations could be unblocked but never deleted, and neither tab had a way to clear everything at once.
+
+**What we did:** the message is deleted straight away and the undo bar only offers a way back. Blocked conversations now have **Delete** next to **Unblock**, and both tabs have **Empty** in the top bar behind a confirmation.
+
+### Blocked senders now actually get cleared out
+
+**The problem:** a blocked number that kept texting could never be auto-deleted. Its age was measured from the last message, so every new text from the spammer reset its own clock and the folder only ever grew. This was the wrong way round, and it had a nasty second effect: a number you had *just* blocked was cleared straight away if its older messages happened to be old.
+
+**What we did:** a blocked sender is now aged from the day you blocked them. The number stays blocked either way, so if the conversation is cleared, the next message from it is caught again as a fresh entry.
+
 ### The app icon badge now shows a number
 
 **The problem:** notifications never told Android what number to put on the app icon, so any launcher that draws numbers instead of a dot showed nothing at all. It had been broken for a while.

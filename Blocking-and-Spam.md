@@ -37,6 +37,20 @@ The conversation returns to your inbox and their messages notify you normally ag
 
 You can also unblock from the chat's three-dot menu.
 
+### How to delete a blocked conversation
+
+Same place, same tab — tap **Delete** on the row instead. That removes the
+conversation and its blocked messages and lifts the block in one go, rather than
+leaving you to unblock first and then clear the history.
+
+To clear every blocked sender at once, use **Empty** at the top of the
+Conversations tab. It asks first.
+
+> **Delete** and **Unblock** differ in what they leave behind. Unblocking keeps
+> the conversation and its history and sends it back to your inbox; Delete clears
+> the conversation away. If you only want their messages to stop being caught,
+> Unblock is the smaller change.
+
 ---
 
 ## Blocking words
@@ -71,7 +85,12 @@ The message is:
 - Not notified, and makes no sound
 - Listed under **Spam & Blocked → Messages**
 
-To remove it for good, tap **Delete** on it in that folder.
+To remove it for good, tap **Delete** on it in that folder. The delete happens
+straight away and a short **Undo** bar follows, so a mis-tap is one tap to
+reverse — you do not have to sit and watch the bar to be sure it worked.
+
+To clear every caught message at once, use **Empty** at the top of the Messages
+tab. It asks first.
 
 > The keyword dialog says these messages are moved to Trash. That wording is out of date — they go to **Spam & Blocked → Messages**, which is where you will find them.
 

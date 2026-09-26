@@ -125,8 +125,11 @@ The same two numbers can be changed from the folders themselves — open
 [Trash](https://github.com/an1ndra/Messages/wiki/Folders) or Spam & Blocked and
 use the bin icon at the top right. Both places change the same setting.
 
-> A blocked sender who is still texting is never cleared out, because their entry
-> is aged by the last message rather than by the day you blocked them.
+> A blocked sender is aged from **the day you blocked them**, not from their last
+> message. A spammer who keeps texting cannot keep resetting their own clock, so
+> the folder stays a fixed size instead of growing forever. The number stays
+> blocked either way: if the conversation is cleared, the next message from it is
+> caught again as a fresh entry.
 
 The cleanup runs the next time you open the app, so you do not have to think
 about it.

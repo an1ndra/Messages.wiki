@@ -86,7 +86,10 @@ Blocked messages are stored, so you can still read them later, but they:
 - do not count as unread
 - do not raise a notification
 
-Tap a row to open the conversation. Tap **Unblock** to let that number through again and send it back to your inbox.
+Tap a row to open the conversation. Each row has two actions:
+
+- **Unblock** — let that number through again and send it back to your inbox
+- **Delete** — remove the conversation and its blocked messages, and lift the block
 
 ### Spam & Blocked → Messages
 
@@ -94,9 +97,16 @@ Single messages that contained a word you blocked, from a sender you have **not*
 
 The message is kept and you can see who it was from, but it is hidden from the chat, it does not count as unread, and it does not notify you.
 
-Tap **Delete** to remove it for good.
+Tap **Delete** to remove it. A short **Undo** bar follows, so a mis-tap is one tap to reverse.
 
 > The keyword dialog in Settings says these go to Trash. That wording is out of date — they go to **Spam & Blocked → Messages**, which is where you will actually find them.
+
+### Emptying the folder
+
+**Empty** sits in the top bar while a tab has something in it. It clears the tab
+you are looking at and nowhere else — **Empty** on Conversations lifts every
+block, **Empty** on Messages deletes every caught message. Both ask you to
+confirm first, and neither can be undone.
 
 ---
 

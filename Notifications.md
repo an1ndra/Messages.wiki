@@ -31,6 +31,25 @@ Tap the notification itself to open the conversation.
 
 > **Reply is not offered** for senders with a name instead of a number, such as "A1-SRB" or "MY-BANK". There is no number to reply to, so the app leaves the option out rather than showing one that cannot work.
 
+### Expanding a notification
+
+Pull the notification down to expand it and you see the missed messages as a
+list rather than one long wall of text. Android rebuilds the notification every
+time a message arrives, so the list keeps up to five lines.
+
+The list holds **only what you have not read yet**, and only what that person
+sent:
+
+- Your own replies are never in there.
+- Messages you have already read drop out, so a chat you glanced at does not
+  keep replaying its backlog.
+- The sender is named in the header, so a list of five lines from one person is
+  never anonymous.
+
+Each person's conversation gets its own notification, so a busy group and a
+quiet friend do not overwrite each other, and dismissing one leaves the others
+alone.
+
 ---
 
 ## Turning notifications off for one person
@@ -50,6 +69,11 @@ It stays off for that conversation only. Nobody is told, and messages still arri
 The number on the Messages icon counts **chats you have not read**, not individual messages.
 
 So three unread messages from one person show as **1**. Three unread people show as **3**.
+
+The count only moves for messages you have not seen. If you are already reading
+the chat when a message arrives, it is marked read on arrival and the badge
+stays where it was — you can watch a conversation you have open without the
+number climbing.
 
 > If your launcher only shows a dot instead of a number, that is the launcher's own choice. Some launchers cannot show numbers at all. If you want to see a number, try a launcher that supports badges, such as Lawnchair.
 
