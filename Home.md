@@ -39,6 +39,7 @@ Conversation list                     ← you start here
 │                                      │
 │                                      ├── Tap the name at the top ──► Contact details
 │                                      ├── Three dots (⋮) ───────────► Chat menu
+│                                      │     · Search
 │                                      │     · Details
 │                                      │     · Block number
 │                                      │     · Archive
@@ -75,7 +76,8 @@ Conversation list                     ← you start here
 - Archive chats you want to keep but not see
 - Swipe a chat to archive or delete it
 - Move unread chats to the top
-- Search your chats
+- Search your chats — opening a result takes you straight to the matching message
+- Search inside one conversation, stepping through every match
 - Delete a whole chat, or just some messages inside it
 
 **Getting rid of junk**

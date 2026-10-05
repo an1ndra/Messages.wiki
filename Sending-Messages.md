@@ -81,6 +81,18 @@ Locking is covered in [Privacy and Security](https://github.com/an1ndra/Messages
 
 ---
 
+## Searching inside a chat
+
+Three dots → **Search**. A box opens at the top of the chat, and it looks through **only this conversation** — other chats are not searched.
+
+Type a word and the app jumps to the newest match and flashes it. A counter shows where you are, like `2 of 5`, and the up and down arrows step through the matches — up for older, down for newer. Tap the back arrow to close the search and return to the chat.
+
+This is handy for finding one thing in a long thread without scrolling through all of it.
+
+To search the whole conversation list instead, see [Conversations → Searching](https://github.com/an1ndra/Messages/wiki/Conversations#searching).
+
+---
+
 ## Forwarding
 
 1. Select one or more messages.

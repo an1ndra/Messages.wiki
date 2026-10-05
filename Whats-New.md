@@ -135,6 +135,18 @@ The SIM icon used to be hard to make out in both light and dark mode. It now has
 
 These are finished and tested but **not in your app yet**. They merge into the next release.
 
+### Search will take you to the match
+
+**Now:** searching the conversation list finds a chat, but opening it starts you at the bottom of the thread — you still have to find the words yourself.
+
+**After:** the app carries the search into the chat. It scrolls to the matching message and highlights it for a moment, so you can see where the hit is instead of hunting for it.
+
+### You will be able to search inside a single chat
+
+**Now:** there is no way to search one conversation on its own.
+
+**After:** the three-dot menu in a chat gets a **Search** item. The box at the top looks only at that conversation, jumps to the newest match as you type, and gives you a counter (`2 of 5`) and up and down arrows to step through every match without leaving the chat.
+
 ### Notifications will show the whole conversation
 
 **Now:** expanding a notification shows one long message and nothing before it.
