@@ -28,7 +28,7 @@ Just tap the row. The chat opens on the newest message, and loads older ones as 
 
 ## Searching
 
-Tap the search icon at the top of the list and type a name, a number, or even words from inside a message.
+Tap the search icon at the top of the list and type a name, a number, or words from **any** message — not just the last one. A chat whose history contains the word shows up, even if that message is old.
 
 When you open a chat from a search result, the app does not just drop you at the bottom. It scrolls straight to the matching message and highlights it for a moment, so you can see where the words are. To search within a single conversation instead, see [Sending Messages → Searching inside a chat](https://github.com/an1ndra/Messages/wiki/Sending-Messages#searching-inside-a-chat).
 

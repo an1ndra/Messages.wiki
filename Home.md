@@ -6,6 +6,14 @@ A simple, offline SMS app for Android. It looks and works like Google Messages, 
 
 ---
 
+## Is it working?
+
+Yes. Messages is a working SMS app you can use every day. Sending and receiving texts and pictures, notifications, replying from a notification, scheduled messages, search, blocking, backups, and app lock all work — it is the app the developer uses as their own SMS app.
+
+A few things are still on the way: reactions, group chats, and video or file attachments. [What's New](https://github.com/an1ndra/Messages/wiki/Whats-New) tracks what is finished and what is coming next.
+
+---
+
 ## Start here
 
 | Page | What it covers |
