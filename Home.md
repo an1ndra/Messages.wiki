@@ -30,6 +30,7 @@ A few things are still on the way: reactions, group chats, and video or file att
 | [Using Two SIM Cards](https://github.com/an1ndra/Messages/wiki/Using-Two-SIM-Cards) | Choosing which SIM sends a message |
 | [Accessibility](https://github.com/an1ndra/Messages/wiki/Accessibility) | Bigger text, higher contrast, less movement |
 | [Troubleshooting](https://github.com/an1ndra/Messages/wiki/Troubleshooting) | Fixes for the usual problems |
+| [Help Translate](https://github.com/an1ndra/Messages/wiki/Help-Translate) | Translate the app into your language, for everyone who uses it after you |
 | [What's New](https://github.com/an1ndra/Messages/wiki/Whats-New) | Recent changes, and what is coming next |
 
 **Already have the app?** See [Installation Guide — Messages (F-Droid)](https://github.com/an1ndra/Messages/wiki/Installation-Guide-%E2%80%94-Messages-(F%E2%80%90Droid)) and [Installation Guide From GitHub](https://github.com/an1ndra/Messages/wiki/Installation-Guide-From-GitHub) if you need help installing it.
