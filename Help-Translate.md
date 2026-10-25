@@ -59,7 +59,7 @@ The small print inside the app ([Settings → Advanced](https://github.com/an1nd
 
 Open an issue on GitHub and say which language you would like to contribute. When it is added to the Crowdin project, it appears there as an empty scaffold and you can begin.
 
-You will not need to translate everything alone — but you will need to finish it, because that is the only way it reaches a release. Persian was recently requested this way (see issue [#375](https://github.com/an1ndra/Messages/issues/375)), and anyone who can write Persian is welcome to make it happen.
+You will not need to translate everything alone — but you will need to finish it, because that is the only way it reaches a release.
 
 ---
 
