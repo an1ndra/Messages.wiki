@@ -32,7 +32,7 @@ A few strings look odd on purpose, and three things are worth knowing before you
 - **Keep it short where the English is short.** Many strings are buttons, menu items, or notification text. If yours runs twice as long, it will not fit.
 - **Write it yourself.** You know your language better than a machine does, and so does the person reading it. If a line has several possible meanings, open the **Comments** tab on that string and ask — the context is answered before anything ships.
 
-Right-to-left languages (Arabic, for example, or Persian, if anyone picks it up) are fully supported: texts, messages, and timestamps lay themselves out correctly.
+Right-to-left languages (Arabic and Persian, for example) are fully supported: texts, messages, and timestamps lay themselves out correctly.
 
 ---
 
@@ -40,7 +40,7 @@ Right-to-left languages (Arabic, for example, or Persian, if anyone picks it up)
 
 - Translations come back from Crowdin automatically and are reviewed before they merge — they never go straight into the app.
 - **A language appears on phones only once every string is finished.** A half-translated language shows plain English, so nobody sees your partial work mid-sentence.
-- When a language is complete, it shows up under **Settings → Per-app language** (and in the system one on Android 13+), and the next release carries it.
+- When a language is complete, it becomes available in Android's own **Settings → Per-app language** for the app (Android 13 and up; on older versions the app follows the system language), and the next release carries it.
 
 ---
 
@@ -49,9 +49,7 @@ Right-to-left languages (Arabic, for example, or Persian, if anyone picks it up)
 Thank you — that is a real contribution too.
 
 - If you have a Crowdin account, leave a suggestion or vote on the string. That is the fastest path.
-- Otherwise, open a GitHub issue at [github.com/an1ndra/Messages](https://github.com/an1ndra/Messages/issues). Saying which screen, which words, and what it should have said is plenty.
-
-The small print inside the app ([Settings → Advanced](https://github.com/an1ndra/Messages/wiki/Settings)) says the same thing: translations are community-powered and may contain errors, and reporting one is how it gets fixed.
+- Otherwise, open a GitHub issue at [github.com/an1ndra/Messages](https://github.com/an1ndra/Messages/issues). Saying which screen, which words, and what it should have said is plenty. Translations are community-powered and may contain mistakes — reporting one is how it gets fixed.
 
 ---
 
