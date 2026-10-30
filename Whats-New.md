@@ -78,6 +78,22 @@ Inside a right-to-left message, phone numbers and codes used to be painted in re
 
 ## New features
 
+### Dates in the calendar you actually read
+
+Dates can now be written in **Persian (Jalali)**, **Islamic Hijri**, **Hebrew**,
+**Buddhist**, **Japanese**, **Indian (Saka)**, **Coptic**, or Gregorian.
+
+`Settings → Advanced settings → Calendar`
+
+It starts on **Automatic**, which follows the language the app is running in:
+Jalali for Persian, Hijri for Arabic, Gregorian for everything else. Pick one and
+it stays picked.
+
+Month names and digits come from your app language, so a Persian phone reads
+**۴ آبان ۱۴۰۵** and an English one reads **Aban 4, 1405**. Times do not change,
+and nothing about your messages is converted — see
+[Regional Calendars](https://github.com/an1ndra/Messages/wiki/Regional-Calendars).
+
 ### Import from SMS Import / Export
 
 If you are moving from another messaging app, the app can now read its backups.

@@ -23,6 +23,7 @@ A few things are still on the way: reactions, group chats, and video or file att
 | [Sending Messages](https://github.com/an1ndra/Messages/wiki/Sending-Messages) | Writing, pictures, scheduled and delayed sending, forwarding |
 | [Folders](https://github.com/an1ndra/Messages/wiki/Folders) | Inbox, Archived, Trash, Spam & Blocked — what goes where |
 | [Settings](https://github.com/an1ndra/Messages/wiki/Settings) | Every setting, explained in plain words |
+| [Regional Calendars](https://github.com/an1ndra/Messages/wiki/Regional-Calendars) | Dates in Jalali, Hijri, and other calendars |
 | [Notifications](https://github.com/an1ndra/Messages/wiki/Notifications) | Sounds, the app icon badge, replying from a notification |
 | [Blocking and Spam](https://github.com/an1ndra/Messages/wiki/Blocking-and-Spam) | Block a number, or block words in messages |
 | [Backup and Import](https://github.com/an1ndra/Messages/wiki/Backup-and-Import) | Save your messages, move them from another app |

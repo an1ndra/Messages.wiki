@@ -102,6 +102,7 @@ If you have messages scheduled for later, they are listed at the bottom of this 
 | Setting | Default | What it does |
 |---|---|---|
 | **Font** | System default | Choose from System default, DM Sans, Inter, Figtree, or Poppins. |
+| **Calendar** | Automatic | Which calendar dates are written in. Automatic follows your language: Jalali for Persian, Hijri for Arabic, Gregorian for everything else. See [Regional Calendars](https://github.com/an1ndra/Messages/wiki/Regional-Calendars). |
 | **Emoji button** | Off | Shows a small emoji button next to the message box. |
 
 ### Auto-delete
