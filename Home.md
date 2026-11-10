@@ -8,9 +8,9 @@ A simple, offline SMS app for Android. It looks and works like Google Messages, 
 
 ## Is it working?
 
-Yes. Messages is a working SMS app you can use every day. Sending and receiving texts and pictures, notifications, replying from a notification, scheduled messages, search, blocking, backups, and app lock all work — it is the app the developer uses as their own SMS app.
+Yes. Messages is a working SMS app you can use every day. Sending and receiving texts and pictures, notifications, replying from a notification, scheduled messages, search, blocking, backups, app lock, reactions, group chats, starred messages, and home-screen widgets all work — it is the app the developer uses as their own SMS app.
 
-A few things are still on the way: reactions, group chats, and video or file attachments. [What's New](https://github.com/an1ndra/Messages/wiki/Whats-New) tracks what is finished and what is coming next.
+A few things are still on the way: video and file attachments. [What's New](https://github.com/an1ndra/Messages/wiki/Whats-New) tracks what is finished and what is coming next.
 
 ---
 
@@ -19,16 +19,17 @@ A few things are still on the way: reactions, group chats, and video or file att
 | Page | What it covers |
 |---|---|
 | [Getting Started](https://github.com/an1ndra/Messages/wiki/Getting-Started) | Install it, give permissions, first message |
-| [Conversations](https://github.com/an1ndra/Messages/wiki/Conversations) | The message list, swipes, long-press, pinning, archiving |
-| [Sending Messages](https://github.com/an1ndra/Messages/wiki/Sending-Messages) | Writing, pictures, scheduled and delayed sending, forwarding |
+| [Conversations](https://github.com/an1ndra/Messages/wiki/Conversations) | The message list, swipes, long-press, pinning, archiving, search scopes, multi-select, starring |
+| [Sending Messages](https://github.com/an1ndra/Messages/wiki/Sending-Messages) | Writing, pictures, reactions, starring, scheduled and delayed sending, forwarding, searching inside a chat |
 | [Folders](https://github.com/an1ndra/Messages/wiki/Folders) | Inbox, Archived, Trash, Spam & Blocked — what goes where |
 | [Settings](https://github.com/an1ndra/Messages/wiki/Settings) | Every setting, explained in plain words |
 | [Regional Calendars](https://github.com/an1ndra/Messages/wiki/Regional-Calendars) | Dates in Jalali, Hijri, and other calendars |
-| [Notifications](https://github.com/an1ndra/Messages/wiki/Notifications) | Sounds, the app icon badge, replying from a notification |
+| [Notifications](https://github.com/an1ndra/Messages/wiki/Notifications) | Sounds, the app icon badge, replying from a notification, per-chat notification profiles |
 | [Blocking and Spam](https://github.com/an1ndra/Messages/wiki/Blocking-and-Spam) | Block a number, or block words in messages |
-| [Backup and Import](https://github.com/an1ndra/Messages/wiki/Backup-and-Import) | Save your messages, move them from another app |
+| [Backup and Import](https://github.com/an1ndra/Messages/wiki/Backup-and-Import) | Save your messages, move them from another app, periodic backups |
 | [Privacy and Security](https://github.com/an1ndra/Messages/wiki/Privacy-and-Security) | App lock, privacy mode, hiding links, locking messages |
 | [Using Two SIM Cards](https://github.com/an1ndra/Messages/wiki/Using-Two-SIM-Cards) | Choosing which SIM sends a message |
+| [Home Screen Widgets](https://github.com/an1ndra/Messages/wiki/Home-Screen-Widgets) | The two widgets you can put on your launcher |
 | [Accessibility](https://github.com/an1ndra/Messages/wiki/Accessibility) | Bigger text, higher contrast, less movement |
 | [Troubleshooting](https://github.com/an1ndra/Messages/wiki/Troubleshooting) | Fixes for the usual problems |
 | [Help Translate](https://github.com/an1ndra/Messages/wiki/Help-Translate) | Translate the app into your language, for everyone who uses it after you |
@@ -48,14 +49,19 @@ Conversation list                     ← you start here
 ├── Tap a conversation ──────────────► Chat
 │                                      │
 │                                      ├── Tap the name at the top ──► Contact details
+│                                      │     · Call / contact info
+│                                      │     · Notification profile (per chat)
+│                                      │     · Bubble conversation
+│                                      │     · Block number
+│                                      │     · Add people (groups)
 │                                      ├── Three dots (⋮) ───────────► Chat menu
 │                                      │     · Search
+│                                      │     · Add people
 │                                      │     · Details
-│                                      │     · Block number
-│                                      │     · Archive
 │                                      │     · SIM picker (two SIMs only)
-│                                      │     · Notifications on/off
-│                                      │     · Drafts
+│                                      │     · Archive
+│                                      │     · Delete
+│                                      │     · Block / Unblock number
 │                                      └── Long-press a message ─────► Message actions
 │
 ├── Tap 📁 (archive icon) ───────────► Archived chats
@@ -65,6 +71,8 @@ Conversation list                     ← you start here
 │                                      │     └── Accessibility
 │                                      ├── Trash
 │                                      └── Spam & Blocked
+└── Long-press a conversation ───────► Quick actions (pin, archive, delete,
+                                       block, select more)
 ```
 
 ---
@@ -77,17 +85,22 @@ Conversation list                     ← you start here
 - Reply without opening the app, straight from the notification
 - Schedule a message for later, or set a short delay before it sends
 - Forward messages to someone else
+- React to a message with an emoji (the reaction is mirrored to the other person as a short text, since SMS cannot carry a reaction)
+- Star a message and find all your starred messages later
 - Lock a message so nobody can read it by accident
 - Save a picture to your gallery
 - Long messages are split into parts automatically
+- Pinch to zoom the text in a chat, from 0.7× to 2.5×
 
 **Organising**
 - Pin the chats that matter
 - Archive chats you want to keep but not see
-- Swipe a chat to archive or delete it
+- Swipe a chat to archive, delete, mark read or unread, pin, or block it (each direction configurable)
 - Move unread chats to the top
 - Search your chats — opening a result takes you straight to the matching message
+- Filter search by All, Contacts, Messages, Unread, or Starred
 - Search inside one conversation, stepping through every match
+- Select several conversations at once to archive or delete them
 - Delete a whole chat, or just some messages inside it
 
 **Getting rid of junk**
@@ -101,16 +114,29 @@ Conversation list                     ← you start here
 - Turn on Privacy mode to block screenshots and hide message previews
 - Hide links inside messages
 - Encrypt your backup with a PIN
+- Per-chat notification profiles, so one conversation can be silent while the rest ring
+- Home-screen widgets show nothing while the app is locked or in Privacy mode
 
 **Looks and feels**
-- Light, dark, or follow the system
+- Light, dark, Amoled (pure black), System default, or Dynamic (follows your wallpaper on Android 12+)
 - Five different fonts
 - Bigger text, bolder text, higher contrast, larger buttons
 - Turn animations off
+- Five notification sounds, or manage sound, vibration and priority per category in Android's settings
+
+**Groups**
+- Start a group from a chat or a new chat
+- Name the group, add or remove people
+- A group text is sent once per member; a group picture is sent as one MMS to everyone
 
 **Two SIM cards**
 - See which SIM sent or received each message
 - Tap once to switch which SIM the next message goes out on
+- Rename a SIM in your phone's settings and the app uses that name, even in the message list
+
+**Home screen**
+- Two widgets: a recent-conversations list and an unread-bubbles view
+- Both refresh when your messages change, and stay blank while the app is locked
 
 ---
 
@@ -118,5 +144,30 @@ Conversation list                     ← you start here
 
 - **The app needs to be your default SMS app** to receive messages. It will ask you on first launch.
 - **Messages are not stored in the cloud.** If you uninstall the app, they go with it — unless you made a backup first. See [Backup and Import](https://github.com/an1ndra/Messages/wiki/Backup-and-Import).
-- **Reactions are not available yet.** The groundwork is there, but there is no button to use them. This is on the list.
-- **Group chats are not available yet.** "Add people" in the chat menu is a placeholder and does nothing yet.
+- **Video and file attachments are not available yet.** You can send pictures only.
+- **Reactions are local.** The emoji appears on your phone; the other person gets a short text such as `Reacted 👍 to "..."`.
+- **Group texts are sent separately.** A message to a group goes out once per member, so replies come back one-to-one rather than as a group thread.
+- **Some launchers only draw a dot** for the unread badge. If you want a number, try a launcher that supports badges, such as Lawnchair.
+
+---
+
+## Things we know are not finished
+
+Being straight with you about what does not work yet:
+
+| Missing | Why it matters |
+|---|---|
+| **Video and file attachments** | You can send pictures only, not video, audio, or documents. |
+| **Reading SMS from a blocked number in the chat list** | Blocked conversations are in Spam & Blocked, not your inbox. |
+
+If any of these matter to you, please [open an issue](https://github.com/an1ndra/Messages/issues) or vote for an existing one.
+
+---
+
+## Older changes
+
+Looking for something further back? The full history is in the [repository commits](https://github.com/an1ndra/Messages/commits/Develop), and every change has an issue or pull request explaining why it was made.
+
+---
+
+*Spot something wrong on this page? [Let us know](https://github.com/an1ndra/Messages/issues).*

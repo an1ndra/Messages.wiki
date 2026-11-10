@@ -42,11 +42,11 @@ You can cancel during the countdown.
 
 ## Schedule a message for later
 
-**Press and hold the send button.** You get a date picker, then a time picker.
+**Press and hold the send button.** You get a date picker (which follows your chosen calendar), then a time picker.
 
-The message is saved and will send itself at that time. It shows up in [Settings](https://github.com/an1ndra/Messages/wiki/Settings) with a cancel button, so you can call it off.
+The message is saved and will send itself at that time. It shows up in `Settings → Scheduled messages`, where you can cancel it or reschedule it, and search through the list.
 
-> The **Scheduled messages** switch in Settings controls whether the list of scheduled messages is shown. It does not stop you scheduling — long-pressing send always works.
+> The **Scheduled messages** switch in `Settings → Advanced` turns the whole feature on or off. Off hides the option in the chat, but the list of already-scheduled messages is still reachable. Long-pressing send always works when the feature is on.
 
 ---
 
@@ -61,6 +61,7 @@ A toolbar appears at the top with:
 | **✕** | Leave selection mode |
 | **Copy** | Copies all selected text to your clipboard |
 | **Forward** | Sends the text to someone else — see below |
+| **Star** | Stars or unstars the selected messages |
 | **Delete** | Moves the selected messages to Trash, with an Undo button |
 | **⋮** | More options, listed below |
 
@@ -80,6 +81,28 @@ Forwarding sends **text only**. A forwarded picture arrives as its text, not as 
 Locking is covered in [Privacy and Security](https://github.com/an1ndra/Messages/wiki/Privacy-and-Security).
 
 ---
+
+## Reacting to a message
+
+Long-press a single message. A row of eight emoji appears above it: 👍 😂 ❤️ 🔥 😢 😮 🙏 🎉. Tap one to add it; tap it again to remove it.
+
+Reactions are kept on your phone. The other person gets a short text such as `Reacted 👍 to "..."`, so the reaction travels as a normal SMS and works with any phone. A reaction is only offered for a conversation with a real phone number that is not blocked.
+
+## Starring messages
+
+Long-press one or more messages and tap **Star** in the toolbar. A starred message shows a star mark on its bubble.
+
+To see every starred message in one place, open the conversation list, tap the search icon, and choose the **Starred** chip. Tapping a result opens that chat at the matching message.
+
+## Zooming a chat
+
+Pinch with two fingers to scale the text in a chat, from 0.7× to 2.5×. A small pill appears showing the current zoom; tap it to return to 1×. You can turn the gesture off in `Settings → Inbox settings → Pinch to zoom conversation text`.
+
+## Sending to a group
+
+A conversation with more than one person is a group. A text message to a group is sent once to each member, so replies come back one-to-one rather than as a group thread. A picture message to a group is sent as a single MMS to everyone.
+
+Start a group from a chat with **three dots → Add people**, or from a new chat by choosing several people.
 
 ## Searching inside a chat
 

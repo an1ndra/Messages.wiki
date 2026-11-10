@@ -22,7 +22,7 @@ Work down this list:
 
 1. **`Settings → Notifications`** is on
 2. **Android's own permission** is granted: `Android Settings → Apps → Messages → Notifications`
-3. **Not switched off for that one chat** — open the chat, tap the name, check **Notifications**
+3. **Not switched off for that one chat** — open the chat, tap the name, and check **Notification profile**. A conversation with its own profile can be silent or turned off in Android's settings
 4. **Not blocked** — blocked numbers never notify you
 5. **Receive sound** is separate from notifications. If notifications are not appearing at all, sound is not the problem
 
@@ -138,6 +138,22 @@ That is **Privacy mode** working. Turn it off at `Settings → Advanced → Priv
 It asks once, and then asks again later if you decline. To set it without the prompt, go to:
 
 `Android Settings → Apps → Default apps → SMS app`
+
+---
+
+## A picture did not send and I want to know why
+
+Large pictures go over mobile data, which can fail on a weak connection. Try again on Wi-Fi, or send a smaller picture.
+
+Note that picture messages are sent as **MMS**, which normally uses mobile data rather than Wi-Fi. Some networks will not send MMS over Wi-Fi at all, so if you have no signal, picture messages can fail while text messages still work.
+
+If picture messages fail on one SIM but work on another, check `Settings → Advanced → MMS support` — it reports what each carrier publishes for MMS on each card.
+
+---
+
+## The widget shows "Tap to unlock" even though the app is not locked
+
+Check that **Privacy mode** is off in `Settings → Privacy mode`. Privacy mode locks the widget the same way App lock does. See [Home Screen Widgets](https://github.com/an1ndra/Messages/wiki/Home-Screen-Widgets).
 
 ---
 

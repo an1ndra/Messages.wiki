@@ -68,7 +68,7 @@ You do not need to configure these, but it is worth knowing they are handled:
 
 Two appearance options live outside the accessibility screen:
 
-- **Theme** — Light, Dark, or System default, at `Settings → Theme`
+- **Theme** — Light, Dark, Amoled, System default, or Dynamic, at `Settings → Theme`
 - **Font** — the typeface itself, at `Settings → Advanced → Font`: System default, DM Sans, Inter, Figtree, or Poppins
 
 ---

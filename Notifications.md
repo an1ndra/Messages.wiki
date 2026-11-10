@@ -52,15 +52,19 @@ alone.
 
 ---
 
-## Turning notifications off for one person
+## Changing notifications for one person
 
-For a specific conversation:
+Messages does not keep its own per-chat mute. Instead, each conversation can own its own Android notification channel, which you then control in Android's settings (sound, vibration, priority, or silence).
 
 1. Open the chat
 2. Tap the name at the top
-3. Turn **Notifications** off
+3. Turn on **Notification profile**
 
-It stays off for that conversation only. Nobody is told, and messages still arrive — they just do not notify you.
+A switch appears. While it is on, tapping the row opens Android's settings page for that conversation, where you can make it silent, change its sound, or turn it off entirely. While it is off, there is no channel for that chat and it uses the category default.
+
+Turning it off again removes the chat's own channel and it goes back to the shared one.
+
+> The app keeps no second switch of its own, so the channel you tune in Android's settings is the one that decides — there is nothing to disagree with.
 
 ---
 
@@ -81,15 +85,25 @@ number climbing.
 
 ## Sounds
 
+Sounds are split into two layers.
+
 | Where | What |
 |---|---|
-| `Settings → Notification sound` | The sound for new messages: Default, Classic, Dragon Studio, Chime, or Bubble |
-| `Settings → Advanced → Receive sound` | The on/off switch for incoming sounds |
-| `Settings → Advanced → Send sound` | Plays a sound after you send |
+| `Settings → Advanced → Notifications → Send sound` | Plays a sound after you send a message |
+| `Settings → Advanced → Notifications → Receive sound` | The on/off switch for incoming sounds. Off makes incoming notifications silent, but they still appear |
+| `Settings → Advanced → Notifications → Manage in system settings` | Opens Android's channel page, where you set the sound, vibration and priority for each category (messages, group messages, and so on) and for any conversation that has its own profile |
 
 To silence incoming notifications completely, turn off **Receive sound**. You will still see them — they just arrive quietly.
 
 To silence everything, turn off **Notifications** in Settings.
+
+### Buttons on the notification
+
+Each notification can show **Reply**, **Mark as read**, and **Delete** buttons. You can switch each one off in `Settings → Advanced → Notifications`. Reply is never offered for senders with a name instead of a number, such as "A1-SRB" or "MY-BANK", because there is no number to reply to.
+
+### Bubbles
+
+`Settings → Advanced → Notifications → Close bubble with Back` decides what Back does in a chat bubble: close the bubble, or return to the chat list and leave it open. Whether bubbles are offered at all is Android's own setting, reachable from `Settings → Bubbles`.
 
 ---
 
@@ -124,9 +138,9 @@ If none of that helps, see [Troubleshooting](https://github.com/an1ndra/Messages
 
 You may see Android's own message saying a notification category was removed.
 
-This happens because the app keeps its notification sound choices in separate Android channels, and switches between them by deleting the ones you are not using. Android announces each deletion, which is where the message comes from.
+The app keeps its notification sounds in two Android channels per category (sound on, and sound off), and deletes the one it is not using. Android announces each deletion, which is where the message comes from. You will see it once, when you toggle **Receive sound**, or when the app cleans up channels from an older version on first launch.
 
-It is harmless, but it is noise. It is on the list to be tidied up.
+It is harmless. Nothing is lost.
 
 ---
 

@@ -16,7 +16,7 @@ What the app does to protect your messages, and — just as importantly — what
 
 Ask for your fingerprint, face, or device PIN every time the app opens.
 
-`Settings → Advanced → App lock`
+`Settings → App lock`
 
 You need a screen lock set up on your phone first. If your phone has none, the app will not let you turn this on.
 
@@ -32,9 +32,13 @@ The strictest setting. Turn it on and:
 - **Notifications give nothing away** — you see "New message" instead of the sender and the text
 - **Backups are turned off** until you turn Privacy mode off again
 
-`Settings → Advanced → Privacy mode`
+`Settings → Privacy mode`
 
 To take a screenshot of a conversation, turn Privacy mode off first, take it, then turn it back on.
+
+### Home screen widgets
+
+The two home-screen widgets refuse to hold any conversation data while App lock or Privacy mode is on: they show a lock icon and "Tap to unlock" instead. Tapping opens the app so you can unlock it. See [Home Screen Widgets](https://github.com/an1ndra/Messages/wiki/Home-Screen-Widgets).
 
 ---
 
@@ -48,7 +52,7 @@ Messages often contain web addresses. Some are not ones you want to tap.
 | **Highlight links** | On | Makes web addresses look tappable. |
 | **Link open warning** | On | Asks you to confirm before opening one, with **Open**, **Copy link**, or **Cancel**. |
 
-`Settings → Advanced`
+`Settings → Advanced → Link behaviour`
 
 This is a good combination if you receive a lot of scam texts — turn **Hide links** on and the app will not even show you the address.
 

@@ -9,11 +9,19 @@ Your messages live only on your phone. Uninstall the app and they are gone. A ba
 `Settings → Backup messages`
 
 1. Choose where to save it (see below)
-2. Enter a PIN of **4 to 16 digits**
-3. Enter it again to confirm
+2. Enter a PIN of **4 to 16 digits**, or leave it blank
+3. If you entered a PIN, enter it again to confirm
 4. Tap the button to save
 
-**Write your PIN down somewhere safe.** The app cannot show it to you, and there is no way to recover a backup without it.
+**With a PIN**, the backup is encrypted with AES-256-GCM and can move between phones. **Without a PIN**, the app warns you and saves an unencrypted copy of the database instead — readable by anyone who gets the file. Use a PIN if the file may leave the device or be shared.
+
+**Write your PIN down somewhere safe.** The app cannot show it to you, and there is no way to recover an encrypted backup without it.
+
+### Automatic backups
+
+In the same dialog, **Periodic backup** saves an unencrypted copy on its own, every day or every week, to the folder you chose. Automatic backups are always unencrypted, because there is no one to type a PIN. They stop while Privacy mode is on.
+
+If an automatic backup fails (for example, the folder is no longer reachable), the app retries a few times and records the result in the import & export log.
 
 ### Where backups are saved
 
@@ -74,9 +82,13 @@ If you chose a custom backup folder earlier, the app asks you to grant access to
 
 ## Importing from another app
 
-If you are moving away from a different messaging app, the app can read backups made by **SMS Import / Export** on Android.
+If you are moving away from a different messaging app, `Settings → Import messages` asks which kind of backup you have:
 
-`Settings → Import messages` → **SMS Import / Export (.zip, .json)**
+- **Messages (.enc)** — the app's own backup
+- **SMS Import / Export (.zip, .json)** — backups made by SMS Import / Export on Android
+- **QUIK (QKSMS) backup** — a plain JSON backup from QKSMS/QUIK
+
+Pick the source, then the file, then choose **Merge** or **Restore**.
 
 Two layouts are understood:
 
@@ -113,9 +125,11 @@ Turn it off in `Settings → Advanced`, take your backup, and turn it back on.
 
 ---
 
-## There is no "export my messages" button
+## Exporting and the import & export log
 
-The app does not produce a readable text or spreadsheet export. **Backup messages** is the only way to take your history out, and the file is encrypted by design.
+The app does not produce a readable text or spreadsheet export. **Backup messages** is the only way to take your history out. An encrypted backup needs your PIN; an unencrypted one (manual, with a blank PIN, or any automatic backup) is a plain database file.
+
+Every import and export is recorded in `Settings → Advanced → Import & export log`, newest first, with the outcome, how many messages were added or skipped, any conflicts, and whether it was retried. A **Clear log** button empties it.
 
 The one exception: you can save an individual picture to your gallery using **Save image** on a selected message. It lands in `Pictures/Messages`.
 

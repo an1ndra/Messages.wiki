@@ -44,9 +44,15 @@ If a message was sent before you turned this on, or sent while no particular SIM
 
 The app reads the carrier name from your SIM. If a card has no carrier name — some prepaid or roaming cards do not — it falls back to **SIM 1** or **SIM 2** based on the slot.
 
-You can rename a card in your phone's own settings, and Messages will use the new name.
+You can rename a card in your phone's own settings, and Messages will use the new name. When a card has a name, that name is what shows next to each message it sent, instead of "· SIM 1".
 
 ---
+
+## Checking MMS on each SIM
+
+Not every carrier enables MMS on every SIM. To check, open `Settings → Advanced → MMS support`. Each active SIM is listed with what its carrier publishes: enabled, off, or could not be checked. Two carriers in the same country can disagree, so each SIM is checked on its own.
+
+This reports what the carrier declares, not a tested MMS service — verifying that needs the system APN settings, which only a privileged app can read.
 
 ## Things worth knowing
 

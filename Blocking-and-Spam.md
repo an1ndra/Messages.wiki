@@ -33,6 +33,8 @@ After you block a number:
 
 Go to `Settings → Spam & Blocked` → **Conversations** tab, then tap **Unblock** on the row.
 
+You can also see and unblock everyone you have blocked from `Settings → Inbox settings → Blocking`, which lists the blocked numbers with an unblock action on each row.
+
 The conversation returns to your inbox and their messages notify you normally again.
 
 You can also unblock from the chat's three-dot menu.

@@ -6,7 +6,7 @@ Messages is translated by volunteers, and every translation starts in one place:
 
 ## The languages it ships today
 
-The app comes in **English, Arabic, Chinese (Simplified), Chinese (Traditional), French, German, Hindi, Japanese, Korean, Polish, Portuguese (Brazil), Russian, and Spanish.**
+The app comes in **English, Arabic, Chinese (Simplified), Chinese (Traditional), French, German, Hindi, Japanese, Korean, Persian, Polish, Portuguese (Brazil), Russian, and Spanish.**
 
 English is the source text. Every other language was written by people reading those English lines and writing them out in their own words — which is exactly what you would be doing.
 

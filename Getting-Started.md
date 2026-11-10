@@ -67,15 +67,15 @@ Two things most people change straight away. Both are in **Settings** — tap yo
 
 ### Pick a notification sound
 
-`Settings → Notification sound`
+`Settings → Advanced → Notifications`
 
-Choose from the system default, Classic, Dragon Studio, Chime, or Bubble. You can tap a sound to hear it before you save.
+Turn **Receive sound** on or off, and use **Manage in system settings** to pick the sound, vibration and priority Android uses for each category of message. You can hear a sound by tapping it in Android's own picker.
 
-### Choose Light or Dark
+### Choose a theme
 
 `Settings → Theme`
 
-Pick Light, Dark, or **System default** to follow your phone.
+Pick Light, Dark, **Amoled** (pure black), **System default** to follow your phone, or **Dynamic** to follow your wallpaper on Android 12 and newer.
 
 ---
 
@@ -83,7 +83,7 @@ Pick Light, Dark, or **System default** to follow your phone.
 
 Messages live only on your phone. If you uninstall the app, they are gone. So if you have a lot of history worth keeping, make a backup first.
 
-`Settings → Backup messages` — you choose a 4 to 16 digit PIN, and the app saves an encrypted copy of your messages.
+`Settings → Backup messages` — you choose a PIN of 4 to 16 digits (or leave it blank for an unencrypted copy, with a warning), and the app saves a copy of your messages. You can also turn on **Periodic backup** in the same dialog, which saves an unencrypted copy automatically every day or week.
 
 Full details, including how to move messages in from another app, are in [Backup and Import](https://github.com/an1ndra/Messages/wiki/Backup-and-Import).
 

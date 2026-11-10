@@ -30,6 +30,8 @@ Just tap the row. The chat opens on the newest message, and loads older ones as 
 
 Tap the search icon at the top of the list and type a name, a number, or words from **any** message — not just the last one. A chat whose history contains the word shows up, even if that message is old.
 
+Five filter chips sit under the search box: **All**, **Contacts**, **Messages**, **Unread**, and **Starred**. **All** searches everything; **Contacts** only names and numbers; **Messages** only message text; **Unread** only conversations with unread messages; **Starred** collects every message you have starred, across all chats.
+
 When you open a chat from a search result, the app does not just drop you at the bottom. It scrolls straight to the matching message and highlights it for a moment, so you can see where the words are. To search within a single conversation instead, see [Sending Messages → Searching inside a chat](https://github.com/an1ndra/Messages/wiki/Sending-Messages#searching-inside-a-chat).
 
 ---
@@ -44,6 +46,7 @@ Press and hold a conversation to bring up a small menu at the bottom.
 | **Archive** | Moves the chat out of your inbox but keeps it |
 | **Delete** | Moves the chat to Trash |
 | **Block** | Stops this number's messages reaching you |
+| **Select more** | Starts selecting several conversations at once, so you can archive or delete them together |
 
 Some of these only show if the matching setting is turned on in [Settings](https://github.com/an1ndra/Messages/wiki/Settings). If **Archiving** is off, you will not see the Archive option here.
 
@@ -60,9 +63,11 @@ By default:
 - **Swipe right** → Archive
 - **Swipe left** → Delete
 
-You must drag most of the way across before it triggers, so an accidental nudge does nothing.
+Each direction can be set on its own to one of **Archive**, **Delete**, **Mark read / unread**, **Pin**, **Block**, or **Off**. You must drag most of the way across before it triggers, so an accidental nudge does nothing.
 
-Want the other way around? Turn on **Reverse swipe actions** in [Settings → Advanced](https://github.com/an1ndra/Messages/wiki/Settings).
+Change them in `Settings → Inbox settings → Swipe left / Swipe right`.
+
+Want both directions off at once? Set each to **Off**, or turn the whole thing off with **Swipe actions** in the legacy layout.
 
 Swiping does not work in the **Archived** folder, and you can turn the whole thing off with **Swipe actions** in Settings.
 
@@ -73,7 +78,7 @@ Swiping does not work in the **Archived** folder, and you can turn the whole thi
 - A new message puts a **badge** on the row and bumps the number.
 - Opening the chat clears it.
 - **Mark all as read** in Settings clears every conversation at once.
-- Turning on **Unread at top** moves unread chats above the ones you have already read. Pinned chats still sit above everything.
+- **Unread at top** (off by default) moves unread chats above the ones you have already read. Pinned chats still sit above everything. Turn it on in `Settings → Inbox settings`.
 
 ---
 

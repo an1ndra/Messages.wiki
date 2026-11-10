@@ -4,6 +4,74 @@ A plain-language list of what has changed recently, and what is coming next.
 
 ---
 
+## Just added — new features
+
+### Home screen widgets
+
+Two widgets for your launcher: a recent-conversations list and an unread-bubbles view. Both refresh on their own, follow your theme, and stay blank while the app is locked or in Privacy mode. See [Home Screen Widgets](https://github.com/an1ndra/Messages/wiki/Home-Screen-Widgets).
+
+### Starred messages
+
+Long-press a message and tap **Star**. All your starred messages are collected under the **Starred** search chip on the conversation list.
+
+### Reactions
+
+Long-press a single message to react with one of eight emoji. The reaction is kept on your phone and the other person gets a short text such as `Reacted 👍 to "..."`, because SMS cannot carry a reaction.
+
+### Group chats
+
+Start a group from a chat or a new chat, name it, and add or remove people. A group text is sent once per member; a group picture is sent as one MMS to everyone.
+
+### SIM names in the message list
+
+If you rename a SIM in your phone's settings, that name appears next to each message it sent, instead of "· SIM 1".
+
+### Per-conversation notification profiles
+
+Each chat can own its own Android notification channel. Turn on **Notification profile** in the chat's details and then quiet, change the sound, or turn off that one conversation in Android's settings.
+
+### Pinch to zoom a chat
+
+Pinch to scale the text in a chat from 0.7× to 2.5×. A small pill shows the zoom and resets it with one tap.
+
+### Dynamic and Amoled themes
+
+**Dynamic** follows your wallpaper on Android 12 and newer. **Amoled** is a pure-black dark theme.
+
+### Multi-select conversations
+
+Long-press a conversation, then **Select more**, to archive or delete several at once.
+
+### Search scopes
+
+The search box on the conversation list has filter chips: **All**, **Contacts**, **Messages**, **Unread**, and **Starred**.
+
+### Periodic backups
+
+`Settings → Backup messages` now offers **Periodic backup**, which saves an unencrypted copy automatically every day or week.
+
+### QUIK (QKSMS) import
+
+`Settings → Import messages` can now read a plain JSON backup from QKSMS/QUIK.
+
+### MMS support check
+
+`Settings → Advanced → MMS support` reports, per SIM, whether the carrier has MMS enabled.
+
+### Import & export log
+
+`Settings → Advanced → Import & export log` keeps a record of every import and export, with outcomes, counts, and retries.
+
+### Redesigned settings
+
+Settings now split into General and Advanced, with an Inbox-settings screen for swipe actions, delayed sending, and blocking. You can switch back to the older layout with `Settings → Advanced → Redesigned interface`.
+
+### About screen
+
+`Settings → About` has the version, Star on GitHub, Share, Report an issue (with or without diagnostics), and open-source licences.
+
+---
+
 ## Just added — fixes you may have hit
 
 ### Expanding a notification no longer replays the whole chat
@@ -149,34 +217,6 @@ The SIM icon used to be hard to make out in both light and dark mode. It now has
 
 ## Coming next
 
-These are finished and tested but **not in your app yet**. They merge into the next release.
-
-### Search will find any message, not just the last one
-
-**Now:** searching the conversation list only looks at each chat's newest message (plus its name and number). A word buried deeper in a conversation does not bring that chat up, and opening a result starts you at the bottom of the thread.
-
-**After:** the search looks through every message in every conversation. A chat whose history contains the word shows up, and opening it scrolls straight to the matching message and highlights it for a moment.
-
-### You will be able to search inside a single chat
-
-**Now:** there is no way to search one conversation on its own.
-
-**After:** the three-dot menu in a chat gets a **Search** item. The box at the top looks only at that conversation, jumps to the newest match as you type, and gives you a counter (`2 of 5`) and up and down arrows to step through every match without leaving the chat.
-
-### Notifications will show the whole conversation
-
-**Now:** expanding a notification shows one long message and nothing before it.
-
-**After:** notifications are grouped per sender, so expanding shows the recent messages from that person. Three texts from the same person appear as three lines in one notification, not three separate ones.
-
-### Trash, blocked messages, and blocked senders will all be cleared on a schedule
-
-**Now:** only deleted conversations are cleared automatically, after 30 days. Keyword-blocked messages and blocked senders are kept forever.
-
-**After:** all three are cleared, and you choose how long — 7, 30, 90, or 365 days — per folder. **Trash** and **Spam & Blocked** each get their own length, under **Settings → Advanced → Auto-delete**, and each can be switched off on its own so blocked messages are never touched if you would rather keep them.
-
-A blocked sender who is still texting is never cleared out, because their entry is aged by the last message rather than by the day you blocked them.
-
 ### Some wording will be corrected
 
 Two things in the app currently say something that is not quite true, and it has been confusing people:
@@ -194,8 +234,6 @@ Being straight with you about what does not work yet:
 
 | Missing | Why it matters |
 |---|---|
-| **Reactions** | The groundwork is in the database, but there is no button to react to a message. |
-| **Group chats** | "Add people" in the chat menu is a placeholder and currently does nothing. |
 | **Video and file attachments** | You can send pictures only, not video, audio, or documents. |
 | **Reading SMS from a blocked number in the chat list** | Blocked conversations are in Spam & Blocked, not your inbox. |
 
