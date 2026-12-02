@@ -18,6 +18,10 @@ The start-chat screens now follow the live Google Messages app, measured against
 - There is no limit worth worrying about: ten people were picked, named and created end to end in the tests.
 - Backing out of the naming step leaves nothing behind — the group is created by **Done**, not by **Next**.
 
+### Sending video
+
+The attach tray's **Video** tile opens a picker limited to clips. A picked clip waits in the composer (shown as a play tile), and **Send** delivers it as one MMS part that plays in the chat, just like a picture or voice note. The tray is now a tidy 3x2 grid of six tiles with gaps on both axes.
+
 ### Group avatars
 
 The conversation list and chat bar show a group's members as stacked initials — two for a pair, a triangle for three, a grid for four — while a saved contact shows their own initial and an unknown number keeps the silhouette.
@@ -254,7 +258,7 @@ Being straight with you about what does not work yet:
 
 | Missing | Why it matters |
 |---|---|
-| **Sending video and documents** | You can send pictures, audio, a location or a contact, but not video files or documents. Video you receive does play, and blocked messages stay readable in Spam & Blocked. |
+| **Sending documents** | You can send pictures, video, audio, a location or a contact, but not document files. Blocked messages stay readable in Spam & Blocked. |
 
 If any of these matter to you, please [open an issue](https://github.com/an1ndra/Messages/issues) or vote for an existing one.
 

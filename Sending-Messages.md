@@ -98,9 +98,13 @@ To see every starred message in one place, open the conversation list, tap the s
 
 Pinch with two fingers to scale the text in a chat, from 0.7× to 2.5×. A small pill appears showing the current zoom; tap it to return to 1×. You can turn the gesture off in `Settings → Inbox settings → Pinch to zoom conversation text`.
 
+## Sending video
+
+**+ → Video** opens a picker that shows clips only. Pick one and it waits in the composer with the rest of your draft; tap **Send** when you are ready. The video arrives as an MMS part and plays in the chat. Pictures, audio, a location and a contact have their own tiles in the same tray.
+
 ## Sending to a group
 
-A conversation with more than one person is a group. A text message to a group is sent once to each member, so replies usually come back one-to-one rather than as a group thread. A picture message to a group is sent as a single MMS to everyone.
+A conversation with more than one person is a group. A text message to a group is sent once to each member, so replies usually come back one-to-one rather than as a group thread. A picture or video message to a group is sent as a single MMS to everyone.
 
 ### Starting a group
 
