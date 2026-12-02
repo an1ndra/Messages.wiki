@@ -8,7 +8,7 @@ The conversation list is the app's home screen. This page covers what you can do
 
 Each conversation shows:
 
-- **Avatar** — a letter, or the contact's photo if you have one
+- **Avatar** — the contact's photo if you have one, otherwise their initial. A group shows its members' initials: two as a stacked pair, three as a triangle, four or more as a grid
 - **Name** — the saved contact name, or the number if there is no name
 - **Preview** — the last message, or your draft if you left one unsent
 - **Time** — a relative time like "2m" or "Yesterday"

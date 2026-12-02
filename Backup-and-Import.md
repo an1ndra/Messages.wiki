@@ -104,6 +104,7 @@ Two layouts are understood:
 - Read and unread state
 - Whether it was a text message or a picture message
 - For picture messages, the first picture
+- **Group threads.** A group message in the backup carries the whole member list and the other app's thread id, so the group comes back as one conversation with every member in it (and the generated title), not as a separate 1:1 chat per sender. Each imported message keeps who sent it.
 
 Pictures are copied into the app's own storage, so they do not go missing.
 

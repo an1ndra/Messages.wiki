@@ -6,6 +6,26 @@ A plain-language list of what has changed recently, and what is coming next.
 
 ## Just added — new features
 
+### New conversation and group creation, matched to Google Messages
+
+The start-chat screens now follow the live Google Messages app, measured against it screen by screen:
+
+- **New conversation** is a **To:** field ("Type name or phone number") with a **Create group** pill underneath. Results appear as you type, the matching letters are highlighted, and a typed number offers **Send to**.
+- **New group conversation** lists contacts as one grouped card. Picks become pills in the **To:** field, the title turns into **New group MMS**, and **Next →** appears once two people are chosen.
+- **Add group name** is the optional naming step, with the member avatars, the "Only you can see this group name" note, a 100-character counter and a **Done** pill. **Back** returns to the picker with your picks intact.
+- Dark theme, grouped card corners, the picked-row band, the caret and the field outline all follow the colours and geometry Google Messages uses.
+- Search is by name or number only. The hint used to promise email search, which never worked, so it no longer does.
+- There is no limit worth worrying about: ten people were picked, named and created end to end in the tests.
+- Backing out of the naming step leaves nothing behind — the group is created by **Done**, not by **Next**.
+
+### Group avatars
+
+The conversation list and chat bar show a group's members as stacked initials — two for a pair, a triangle for three, a grid for four — while a saved contact shows their own initial and an unknown number keeps the silhouette.
+
+### Group chats come back from a backup
+
+Importing an SMS Import / Export backup now rebuilds group threads: the members come from the message's recipient list, the exporting app's thread id keeps the group together, and each message keeps its sender. (QUIK backups are SMS-only, so they have no groups to rebuild.) See [Backup and Import](https://github.com/an1ndra/Messages/wiki/Backup-and-Import#importing-from-another-app).
+
 ### Home screen widgets
 
 Two widgets for your launcher: a recent-conversations list and an unread-bubbles view. Both refresh on their own, follow your theme, and stay blank while the app is locked or in Privacy mode. See [Home Screen Widgets](https://github.com/an1ndra/Messages/wiki/Home-Screen-Widgets).
@@ -20,7 +40,7 @@ Long-press a single message to react with one of eight emoji. The reaction is ke
 
 ### Group chats
 
-Start a group from a chat or a new chat, name it, and add or remove people. A group text is sent once per member; a group picture is sent as one MMS to everyone.
+Create one from **New conversation → Create group** (see above), name it, and add or remove people later. A group text is sent once per member; a group picture is sent as one MMS to everyone.
 
 ### SIM names in the message list
 

@@ -100,9 +100,22 @@ Pinch with two fingers to scale the text in a chat, from 0.7× to 2.5×. A small
 
 ## Sending to a group
 
-A conversation with more than one person is a group. A text message to a group is sent once to each member, so replies come back one-to-one rather than as a group thread. A picture message to a group is sent as a single MMS to everyone.
+A conversation with more than one person is a group. A text message to a group is sent once to each member, so replies usually come back one-to-one rather than as a group thread. A picture message to a group is sent as a single MMS to everyone.
 
-Start a group from a chat with **three dots → Add people**, or from a new chat by choosing several people.
+### Starting a group
+
+The start-chat screens work like Google Messages:
+
+1. Tap the **+** button on the conversation list.
+2. **New conversation** opens with a **To:** field ("Type name or phone number") on top. Type a name or number to search — results appear as you type, with the matching letters highlighted. Tapping a person opens a 1:1 chat with them; if you type a number that is not saved, the first row offers **Send to** it.
+3. To make a group instead, tap **Create group** under the field. The screen becomes **New group conversation** and lists your contacts.
+4. Type a name and tap the person. Each pick becomes a pill inside the **To:** field, and the field clears so you can type the next name. With one person picked the title turns into **New group MMS** and the hint becomes **Anyone else?**
+5. Tap **Next →** when you have everyone (two or more).
+6. **Add group name** asks for an optional name. Type one and tap **Done**, or tap **Done** straight away to keep the names of the members as the title. Only you can see this name.
+
+**Back** from **Add group name** returns to the picker with everyone you chose still selected — the group is only created when you tap **Done**. If you pick someone by mistake, press backspace in the empty **To:** field to remove the last pill (tapping a pill does not remove it, same as Google Messages).
+
+You can also start a group from an existing chat with **three dots → Add people**.
 
 ## Searching inside a chat
 

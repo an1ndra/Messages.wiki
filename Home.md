@@ -65,7 +65,10 @@ Conversation list                     ← you start here
 │                                      └── Long-press a message ─────► Message actions
 │
 ├── Tap 📁 (archive icon) ───────────► Archived chats
-├── Tap the big + button ────────────► New chat
+├── Tap the big + button ────────────► New conversation
+│                                      ├── type a name or number
+│                                      └── Create group ──► New group conversation
+│                                           (pick people, Next, Add group name, Done)
 ├── Tap the avatar (top right) ──────► General settings
 │                                      ├── Advanced
 │                                      │     └── Accessibility
@@ -125,8 +128,11 @@ Conversation list                     ← you start here
 - Five notification sounds, or manage sound, vibration and priority per category in Android's settings
 
 **Groups**
-- Start a group from a chat or a new chat
-- Name the group, add or remove people
+- Start a group from **New conversation → Create group**: pick people, tap **Next**, give it a name (or keep the member names), tap **Done**
+- Search the To field by name or number while you build the group; picks show as pills, and backspace in the empty field removes the last one
+- Go back from the naming step and your picks are still there — the group is only created by **Done**
+- Group avatars stack the members' initials: two in a pair, three in a triangle, four in a grid
+- Name the group, add or remove people later from the chat
 - A group text is sent once per member; a group picture is sent as one MMS to everyone
 
 **Two SIM cards**
@@ -146,7 +152,7 @@ Conversation list                     ← you start here
 - **Messages are not stored in the cloud.** If you uninstall the app, they go with it — unless you made a backup first. See [Backup and Import](https://github.com/an1ndra/Messages/wiki/Backup-and-Import).
 - **Video and file attachments are not available yet.** You can send pictures only.
 - **Reactions are local.** The emoji appears on your phone; the other person gets a short text such as `Reacted 👍 to "..."`.
-- **Group texts are sent separately.** A message to a group goes out once per member, so replies come back one-to-one rather than as a group thread.
+- **Group texts are sent separately.** A message to a group goes out once per member, so replies usually come back one-to-one rather than as a group thread.
 - **Some launchers only draw a dot** for the unread badge. If you want a number, try a launcher that supports badges, such as Lawnchair.
 
 ---
