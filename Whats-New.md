@@ -254,8 +254,7 @@ Being straight with you about what does not work yet:
 
 | Missing | Why it matters |
 |---|---|
-| **Video and file attachments** | You can send pictures only, not video, audio, or documents. |
-| **Reading SMS from a blocked number in the chat list** | Blocked conversations are in Spam & Blocked, not your inbox. |
+| **Sending video and documents** | You can send pictures, audio, a location or a contact, but not video files or documents. Video you receive does play, and blocked messages stay readable in Spam & Blocked. |
 
 If any of these matter to you, please [open an issue](https://github.com/an1ndra/Messages/issues) or vote for an existing one.
 

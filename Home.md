@@ -10,7 +10,7 @@ A simple, offline SMS app for Android. It looks and works like Google Messages, 
 
 Yes. Messages is a working SMS app you can use every day. Sending and receiving texts and pictures, notifications, replying from a notification, scheduled messages, search, blocking, backups, app lock, reactions, group chats, starred messages, and home-screen widgets all work — it is the app the developer uses as their own SMS app.
 
-A few things are still on the way: video and file attachments. [What's New](https://github.com/an1ndra/Messages/wiki/Whats-New) tracks what is finished and what is coming next.
+A few things are still on the way: sending video and documents. [What's New](https://github.com/an1ndra/Messages/wiki/Whats-New) tracks what is finished and what is coming next.
 
 ---
 
@@ -150,7 +150,7 @@ Conversation list                     ← you start here
 
 - **The app needs to be your default SMS app** to receive messages. It will ask you on first launch.
 - **Messages are not stored in the cloud.** If you uninstall the app, they go with it — unless you made a backup first. See [Backup and Import](https://github.com/an1ndra/Messages/wiki/Backup-and-Import).
-- **Video and file attachments are not available yet.** You can send pictures only.
+- **Sending video and documents is not available yet.** You can send pictures, audio, a location or a contact; video you receive plays, and blocked messages stay readable in Spam & Blocked.
 - **Reactions are local.** The emoji appears on your phone; the other person gets a short text such as `Reacted 👍 to "..."`.
 - **Group texts are sent separately.** A message to a group goes out once per member, so replies usually come back one-to-one rather than as a group thread.
 - **Some launchers only draw a dot** for the unread badge. If you want a number, try a launcher that supports badges, such as Lawnchair.
@@ -163,8 +163,7 @@ Being straight with you about what does not work yet:
 
 | Missing | Why it matters |
 |---|---|
-| **Video and file attachments** | You can send pictures only, not video, audio, or documents. |
-| **Reading SMS from a blocked number in the chat list** | Blocked conversations are in Spam & Blocked, not your inbox. |
+| **Sending video and documents** | You can send pictures, audio, a location or a contact, but not video files or documents. Video you receive does play, and blocked messages stay readable in Spam & Blocked. |
 
 If any of these matter to you, please [open an issue](https://github.com/an1ndra/Messages/issues) or vote for an existing one.
 
