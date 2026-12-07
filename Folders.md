@@ -23,6 +23,8 @@ Open **Settings** by tapping your avatar at the top right of the conversation li
 
 This is the main list. New messages land here, get an unread badge, and raise a notification.
 
+With **Show categories** on, the inbox splits into tabs — **All**, **Personal**, **Transactions**, **OTP**, and **Spam**. A chat filed under another tab is still in the inbox; tap **All** to see everything. See [Conversations → Categories and tabs](https://github.com/an1ndra/Messages/wiki/Conversations#categories-and-tabs).
+
 ---
 
 ## Archived
@@ -55,7 +57,7 @@ A manual chat shows the **date it was deleted**. If the chat was put in Trash by
 
 The auto-delete icon in the top right of this screen changes how long that is — 7, 30, 90, or 365 days. See [Auto-delete](https://github.com/an1ndra/Messages/wiki/Settings).
 
-> If you turn on **Permanent delete** in [Settings → Advanced](https://github.com/an1ndra/Messages/wiki/Settings), deleting skips Trash entirely and cannot be undone.
+> If you turn on **Permanent delete** in `Settings → Advanced → Auto-delete`, deleting skips Trash entirely and cannot be undone.
 
 ### Trash → Messages
 

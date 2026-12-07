@@ -8,12 +8,16 @@ Type in the box at the bottom of the chat and tap **send**.
 
 If your message is very long, the app splits it into parts for you. You do not need to do anything.
 
-**Sending pictures** — tap the **+** button next to the message box, then choose:
+**Sending pictures and more** — tap the **+** button next to the message box to open the attachment tray:
 
 - **Gallery** — pick an existing picture
 - **Camera** — take a new one
+- **Video** — pick a clip
+- **Audio** — record a voice note
+- **Location** — share a place
+- **Contact** — share a contact card
 
-Pictures are sent as MMS.
+Pictures, video, voice notes and contact cards are all sent as MMS. Everything except text needs [MMS to be on](https://github.com/an1ndra/Messages/wiki/Settings#mms).
 
 ---
 
@@ -23,9 +27,9 @@ Next to the text box you may see:
 
 | Button | When it appears |
 |---|---|
-| **+** | Always — for attaching pictures |
+| **+** | Always — opens the attachment tray |
 | **SIM icon** | Only if you have more than one SIM. Tap it to switch SIM. See [Using Two SIM Cards](https://github.com/an1ndra/Messages/wiki/Using-Two-SIM-Cards) |
-| **Emoji** | Only if you turned on **Emoji button** in [Settings → Advanced](https://github.com/an1ndra/Messages/wiki/Settings) |
+| **Emoji** | Only if you turned on **Emoji button** in `Settings → Inbox settings` |
 | **send** | Always |
 
 ---
@@ -34,7 +38,7 @@ Next to the text box you may see:
 
 Want a few seconds to change your mind? Turn on **Delayed sending**, then every time you tap send a countdown starts instead.
 
-`Settings → Delayed sending`, then **Delay seconds** to choose 1, 3, 5, 10, or 30 seconds. Three seconds is the default.
+`Settings → Inbox settings → Delayed sending`, then **Delay seconds** to choose 1, 3, 5, 10, or 30 seconds. Three seconds is the default.
 
 You can cancel during the countdown.
 
@@ -44,7 +48,7 @@ You can cancel during the countdown.
 
 **Press and hold the send button.** You get a date picker (which follows your chosen calendar), then a time picker.
 
-The message is saved and will send itself at that time. It shows up in `Settings → Scheduled messages`, where you can cancel it or reschedule it, and search through the list.
+The message is saved and will send itself at that time. It shows up in `Settings → Scheduled messages` — that row appears once something is scheduled — where you can cancel it or reschedule it, and search through the list.
 
 > The **Scheduled messages** switch in `Settings → Advanced` turns the whole feature on or off. Off hides the option in the chat, but the list of already-scheduled messages is still reachable. Long-pressing send always works when the feature is on.
 
@@ -141,7 +145,7 @@ To search the whole conversation list instead, see [Conversations → Searching]
 
 The message text is sent to that person as a new message.
 
-Turning off **Forwarding** in [Settings](https://github.com/an1ndra/Messages/wiki/Settings) hides the forward button.
+Turning off **Forwarding** in `Settings → Inbox settings` hides the forward button.
 
 ---
 
@@ -158,9 +162,11 @@ Quick reply is not offered for senders with a name instead of a number, such as 
 
 ## When a message fails to send
 
-A failed message shows **Tap to retry**. Tap it and the app tries again.
+A failed text message shows **Tap to retry**. Tap it and the app tries again.
 
 If you have two SIMs, the message is retried using the SIM you have selected.
+
+Pictures, video and voice notes are MMS, and can fail for reasons a text message does not — no mobile data, MMS off, or a carrier that will not send MMS on that SIM. See [Troubleshooting → Pictures, video or voice notes will not send](https://github.com/an1ndra/Messages/wiki/Troubleshooting#pictures-video-or-voice-notes-will-not-send).
 
 ---
 

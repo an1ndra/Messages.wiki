@@ -23,6 +23,15 @@ In the same dialog, **Periodic backup** saves an unencrypted copy on its own, ev
 
 If an automatic backup fails (for example, the folder is no longer reachable), the app retries a few times and records the result in the import & export log.
 
+Automatic backups are always **unencrypted**, and they stop while Privacy mode is on. You can turn the schedule off in the same dialog, or change it between **Daily** and **Weekly** while it is on.
+
+### If a periodic backup stops working
+
+1. Turn **Privacy mode** off — backups cannot run while it is on
+2. Re-pick the save folder in **Backup messages**; a moved, deleted, or unplugged SD-card folder breaks the permission
+3. Read `Settings → Advanced → Import & export log` for the last error
+4. Read `Settings → Advanced → Diagnostics` → **Backup** for the interval, last run, result, failure detail, and whether a retry is pending
+
 ### Where backups are saved
 
 By default: **`Documents/Messages`**
@@ -122,7 +131,7 @@ You get the same **Merge** or **Restore** choice. With **Restore**, your current
 
 While **Privacy mode** is on, the Backup row is greyed out and says *"Turn off Privacy mode to back up messages."*
 
-Turn it off in `Settings → Advanced`, take your backup, and turn it back on.
+Turn it off in `Settings → Privacy mode`, take your backup, and turn it back on.
 
 ---
 

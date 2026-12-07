@@ -26,6 +26,26 @@ Just tap the row. The chat opens on the newest message, and loads older ones as 
 
 ---
 
+## Categories and tabs
+
+The list can sort itself into tabs, the way Google Messages does:
+
+| Tab | What belongs there |
+|---|---|
+| **All** | Everything |
+| **Personal** | Saved contacts and ordinary phone numbers |
+| **Transactions** | Banks, deliveries, shortcodes, sender IDs, and bill or payment wording |
+| **OTP** | One-time passwords and verification codes |
+| **Spam** | Anything your own rules send here |
+
+The tabs are controlled by **Show categories** in `Settings → Inbox settings → Categories & rules`. Turning them off puts every chat back in one list; it does not delete or move anything.
+
+A chat is filed once, from the message that started it. A later reply does not move it, except that a new verification code can move an ordinary chat into **OTP**. Your own keyword or sender rules always win — see [Settings → Inbox categories and rules](https://github.com/an1ndra/Messages/wiki/Settings#inbox-categories-and-rules).
+
+> A chat that seems to have vanished may simply be in another tab. Tap **All** first.
+
+---
+
 ## Searching
 
 Tap the search icon at the top of the list and type a name, a number, or words from **any** message — not just the last one. A chat whose history contains the word shows up, even if that message is old.
@@ -60,16 +80,14 @@ Swipe a conversation sideways to act on it without opening it.
 
 By default:
 
-- **Swipe right** → Archive
-- **Swipe left** → Delete
+- **Swipe left** → Archive
+- **Swipe right** → Delete
 
 Each direction can be set on its own to one of **Archive**, **Delete**, **Mark read / unread**, **Pin**, **Block**, or **Off**. You must drag most of the way across before it triggers, so an accidental nudge does nothing.
 
-Change them in `Settings → Inbox settings → Swipe left / Swipe right`.
+Change them in `Settings → Inbox settings → Swipe actions`, which opens a small screen with **Swipe left** and **Swipe right**.
 
-Want both directions off at once? Set each to **Off**, or turn the whole thing off with **Swipe actions** in the legacy layout.
-
-Swiping does not work in the **Archived** folder, and you can turn the whole thing off with **Swipe actions** in Settings.
+Swiping does not work in the **Archived** folder.
 
 ---
 
@@ -106,7 +124,7 @@ If you type something and leave the chat without sending, the app saves it as a 
 
 Drafts are cleared once you send the message.
 
-Turning off **Drafts** in [Settings → Advanced](https://github.com/an1ndra/Messages/wiki/Settings) stops this. It also means a chat with nothing in it gets tidied into Trash instead of being kept alive by a draft.
+The redesigned layout always saves a draft. In the older layout, **Settings → Advanced → Drafts** turns this off. Doing so also means a chat with nothing in it gets tidied into Trash instead of being kept alive by a draft.
 
 ---
 
@@ -118,7 +136,7 @@ Turning off **Drafts** in [Settings → Advanced](https://github.com/an1ndra/Mes
 
 Both can be undone from the snackbar. After that, the chat waits in Trash — see [Folders](https://github.com/an1ndra/Messages/wiki/Folders).
 
-If you would rather not keep anything at all, turn on **Permanent delete** in [Settings → Advanced](https://github.com/an1ndra/Messages/wiki/Settings). Then deleting is final and nothing goes to Trash.
+If you would rather not keep anything at all, turn on **Permanent delete** in `Settings → Advanced → Auto-delete`. Then deleting is final and nothing goes to Trash.
 
 > Empty chats are tidied up on their own. If you open a brand new chat, type nothing, and leave, the app deletes it so your list does not fill up with blanks.
 

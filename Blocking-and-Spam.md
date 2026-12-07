@@ -2,6 +2,13 @@
 
 Two different ways to make messages go away. Neither of them is automatic — you decide what to block.
 
+> **Do not confuse the inbox "Spam" tab with the Spam & Blocked folder.** The
+> **Spam** tab is just another inbox category: the chat is still in your inbox,
+> still notifies you, and is only filed away from the other tabs. The
+> **Spam & Blocked** folder is where messages from numbers you blocked and
+> messages containing a blocked word are actually set aside. See
+> [Conversations → Categories and tabs](https://github.com/an1ndra/Messages/wiki/Conversations#categories-and-tabs).
+
 ---
 
 ## Blocking a phone number
@@ -61,7 +68,7 @@ Good for junk that comes from many different senders — promotional texts, priz
 
 ### How to set it up
 
-1. Go to `Settings → Advanced → Blocked keywords**
+1. Go to `Settings → Advanced → Blocked keywords`
 2. Tap **Add**
 3. Type a word or phrase
 4. Tap **Add** again for more

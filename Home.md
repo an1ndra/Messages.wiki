@@ -69,8 +69,16 @@ Conversation list                     ← you start here
 │                                      ├── type a name or number
 │                                      └── Create group ──► New group conversation
 │                                           (pick people, Next, Add group name, Done)
+├── Tap a category tab ──────────────► All / Personal / Transactions / OTP / Spam
 ├── Tap the avatar (top right) ──────► General settings
+│                                      ├── Inbox settings
+│                                      │     ├── Categories & rules
+│                                      │     ├── Swipe actions
+│                                      │     └── Delayed sending, Blocking, …
 │                                      ├── Advanced
+│                                      │     ├── 🔍 search every setting
+│                                      │     ├── MMS support
+│                                      │     ├── Auto-delete
 │                                      │     └── Accessibility
 │                                      ├── Trash
 │                                      └── Spam & Blocked
@@ -85,7 +93,10 @@ Conversation list                     ← you start here
 **Messaging**
 - Send and receive SMS
 - Send pictures as MMS
+- Send video, voice notes, a location or a contact card as MMS
+- See when an SMS was delivered, with **Delivery reports**
 - Reply without opening the app, straight from the notification
+- One-tap **Suggested replies**, chosen on the phone from the message you received
 - Schedule a message for later, or set a short delay before it sends
 - Forward messages to someone else
 - React to a message with an emoji (the reaction is mirrored to the other person as a short text, since SMS cannot carry a reaction)
@@ -96,6 +107,8 @@ Conversation list                     ← you start here
 - Pinch to zoom the text in a chat, from 0.7× to 2.5×
 
 **Organising**
+- Automatic inbox tabs: Personal, Transactions, OTP and Spam
+- Write your own rules to send any word or sender to a tab
 - Pin the chats that matter
 - Archive chats you want to keep but not see
 - Swipe a chat to archive, delete, mark read or unread, pin, or block it (each direction configurable)
@@ -105,6 +118,7 @@ Conversation list                     ← you start here
 - Search inside one conversation, stepping through every match
 - Select several conversations at once to archive or delete them
 - Delete a whole chat, or just some messages inside it
+- Find any setting by name with the search icon on Advanced settings
 
 **Getting rid of junk**
 - Block a phone number
@@ -152,6 +166,7 @@ Conversation list                     ← you start here
 - **Messages are not stored in the cloud.** If you uninstall the app, they go with it — unless you made a backup first. See [Backup and Import](https://github.com/an1ndra/Messages/wiki/Backup-and-Import).
 - **Sending documents is not available yet.** You can send pictures, video, audio, a location or a contact; blocked messages stay readable in Spam & Blocked.
 - **Reactions are local.** The emoji appears on your phone; the other person gets a short text such as `Reacted 👍 to "..."`.
+- **MMS needs mobile data.** Pictures, video and voice notes ride on mobile data, not Wi-Fi. A failed incoming picture is retried automatically a few times; after that it shows *"Couldn't download message — Tap to try again"*, and tapping it starts a fresh round.
 - **Group texts are sent separately.** A message to a group goes out once per member, so replies usually come back one-to-one rather than as a group thread.
 - **Some launchers only draw a dot** for the unread badge. If you want a number, try a launcher that supports badges, such as Lawnchair.
 

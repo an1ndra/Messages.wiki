@@ -101,6 +101,14 @@ To silence everything, turn off **Notifications** in Settings.
 
 Each notification can show **Reply**, **Mark as read**, and **Delete** buttons. You can switch each one off in `Settings → Advanced → Notifications`. Reply is never offered for senders with a name instead of a number, such as "A1-SRB" or "MY-BANK", because there is no number to reply to.
 
+### Suggested replies
+
+**`Settings → Advanced → Notifications → Suggested replies`**
+
+Off by default. When on, the app offers up to three one-tap replies above the message box and on the notification. The phrases are fixed and chosen on the phone by matching the incoming message — a question gets **Yes** / **No**, thanks gets **You're welcome** / **No problem**, and a plain statement gets nothing. There is no model and no network involved.
+
+A wrong suggestion is worse than none, which is why this is opt-in. Turning it off removes both the chips above the composer and the buttons on the notification.
+
 ### Bubbles
 
 `Settings → Advanced → Notifications → Close bubble with Back` decides what Back does in a chat bubble: close the bubble, or return to the chat list and leave it open. Whether bubbles are offered at all is Android's own setting, reachable from `Settings → Bubbles`.
@@ -114,7 +122,7 @@ With **Privacy mode** on, notifications stop giving anything away. Instead of th
 - Title: **New message**
 - Body: **You have a new message**
 
-Find it at `Settings → Advanced → Privacy mode`.
+Find it at `Settings → Privacy mode`.
 
 Android also hides notification content on your lock screen according to your own system setting.
 
@@ -126,7 +134,7 @@ Work through these in order:
 
 1. **Is the app switch on?** `Settings → Notifications`
 2. **Did Android let the app notify you?** `Android Settings → Apps → Messages → Notifications`
-3. **Is it off for this one conversation?** Chat → tap the name → **Notifications**
+3. **Is it off for this one conversation?** Chat → tap the name → **Notification profile**
 4. **Is Privacy mode on?** That hides the content, but you should still get a notification.
 5. **Did you block the sender?** Blocked numbers do not notify you at all.
 

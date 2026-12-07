@@ -32,7 +32,9 @@ Three dots in the chat → the SIM entries are listed with the carrier name, and
 
 ## Seeing which SIM was used
 
-Turn on **`Settings → SIM indicator`**.
+Turn on **SIM indicator**.
+
+In the redesigned layout this switch is not on the Settings screen; it is only in the older layout: turn off **`Settings → Advanced → Redesigned interface`**, then look in Settings for **SIM indicator**.
 
 Each message in a chat then carries a small note such as `· SIM 1`, so you can see at a glance whether a message went out on the right card.
 
@@ -50,9 +52,20 @@ You can rename a card in your phone's own settings, and Messages will use the ne
 
 ## Checking MMS on each SIM
 
-Not every carrier enables MMS on every SIM. To check, open `Settings → Advanced → MMS support`. Each active SIM is listed with what its carrier publishes: enabled, off, or could not be checked. Two carriers in the same country can disagree, so each SIM is checked on its own.
+Not every carrier enables MMS on every SIM. To check, open `Settings → Advanced → MMS support`.
 
-This reports what the carrier declares, not a tested MMS service — verifying that needs the system APN settings, which only a privileged app can read.
+The screen has two parts:
+
+1. **MMS** — the master switch for sending pictures, video, voice notes and contacts. Turning it off removes the attach button, tray and microphone, but incoming MMS is still received.
+2. **One row per active SIM** — the carrier name and what that carrier publishes:
+   - **Enabled by carrier**
+   - **Off on this carrier**
+   - **No network on this SIM**
+   - **Could not be checked**
+
+The row may also show the SIM's country calling code and region, and its number — or *"Number not shared by carrier"* when the network withholds it, which is normal.
+
+This reports what the carrier **declares**, not a tested MMS service. The app is offline and cannot read the system APN settings, so "Enabled by carrier" is not a guarantee. If MMS fails on one SIM and works on the other, the check tells you which side to take up with the carrier. See [Troubleshooting → Pictures, video or voice notes will not send](https://github.com/an1ndra/Messages/wiki/Troubleshooting#pictures-video-or-voice-notes-will-not-send).
 
 ## Things worth knowing
 
