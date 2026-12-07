@@ -124,7 +124,7 @@ If you type something and leave the chat without sending, the app saves it as a 
 
 Drafts are cleared once you send the message.
 
-The redesigned layout always saves a draft. In the older layout, **Settings → Advanced → Drafts** turns this off. Doing so also means a chat with nothing in it gets tidied into Trash instead of being kept alive by a draft.
+Turn this off at `Settings → Inbox settings → Drafts`. It also means a chat with nothing in it gets tidied into Trash instead of being kept alive by a draft.
 
 ---
 

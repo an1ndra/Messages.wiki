@@ -148,6 +148,14 @@ Shows a small emoji button next to the message box.
 
 Opens the list of numbers you have blocked, with an unblock action on each row.
 
+### Drafts
+
+Auto-saves what you have typed but not sent, and puts it back when you reopen the chat. It also shows in the conversation row's preview. On by default.
+
+### SIM indicator
+
+Shows a small note such as `· SIM 1` after a message, so you can see which SIM sent or received it. On by default when two SIMs are in use. See [Using Two SIM Cards](https://github.com/an1ndra/Messages/wiki/Using-Two-SIM-Cards).
+
 ### Delayed sending
 
 Tapping send starts a countdown first, giving you a moment to change your mind. When on, a second row sets how long: 1, 3, 5, 10, or 30 seconds (3 by default).
@@ -384,7 +392,6 @@ When something is wrong, the **MMS activity** and **Transfers** sections usually
 | Seeing a blocked numbers list | **Inbox settings → Blocking** |
 | Choosing which SIM a single message uses | The SIM button next to the message box, or three dots → the SIM entries |
 | Finding where a setting is | The **magnifying glass** on Advanced settings |
-| Seeing the SIM indicator | The older layout only: turn off **Advanced → Redesigned interface**, then look for **SIM indicator** |
 
 ---
 

@@ -32,9 +32,7 @@ Three dots in the chat → the SIM entries are listed with the carrier name, and
 
 ## Seeing which SIM was used
 
-Turn on **SIM indicator**.
-
-In the redesigned layout this switch is not on the Settings screen; it is only in the older layout: turn off **`Settings → Advanced → Redesigned interface`**, then look in Settings for **SIM indicator**.
+Turn on **`Settings → Inbox settings → SIM indicator`**.
 
 Each message in a chat then carries a small note such as `· SIM 1`, so you can see at a glance whether a message went out on the right card.
 
